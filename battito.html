@@ -44,7 +44,7 @@ function improv(){
   <div class="piano">${Array.from({length:48},(_,i)=>`<div class="cell" id="c${i}">${N(i)}</div>`).join("")}</div>`);d.close()
   d.body.onpointerdown=e=>{let t=track(),i=e.target.id.slice(1);t&&i&&(A.resume(),tone(t,C3+24-12*(i/12|0)+i%12).start())}},100)}}
 function instruments(){
-  let schema={v1:255,w1:3,o1:16,s1:11,d1:255,v2:255,w2:3,o2:16,s2:11,d2:255,ea:2e5,es:2e5,er:2e5,e1:1,e2:1,ct:4,ca:11025,cr:255,mw:3,ms:16,ma:255,m1:1,mc:1,ds:16,da:248,ps:16,pa:255,nv:255,vm:255}
+  let schema={v1:255,w1:3,o1:14,s1:11,d1:255,v2:255,w2:3,o2:14,s2:11,d2:255,ea:2e5,es:2e5,er:2e5,e1:1,e2:1,ct:4,ca:11025,cr:255,mw:3,ms:16,ma:255,m1:1,mc:1,ds:16,da:248,ps:16,pa:255,nv:255,vm:255}
   return {init:s=>s.cells=Object.entries(schema).map(([key,max])=>(el("label",s,"",key),Object.assign(el("input",s),{type:"range",key,max,disabled:1}))),presets:{bpm:100,tracks:[
   [255,,9,,,255,,7,,,100,,5970,1,1,2,500,254,,,,,,1,31,4,21,,171],[255,2,6,11,,255,2,6,11,4,88,2000,7505,,,2,3144,51,,7,179,,1,6,60,4,64,,255],[192,2,7,,,201,3,7,,,100,150,7505,,,2,5839,254,,6,195,,1,6,121,6,147,,191],
   [255,,9,,,255,,9,,12,100,,14545,,,,,240,,,,,,2,157,3,47,,70],[255,3,7,,,255,,8,,,22,22,2193,,,3,4067,176,,3,96,,1,4,12,2,84,127,255],[255,2,7,,,154,2,7,,9,2418,1075,10614,,,3,2962,255,,5,124,,1,6,117,3,73,,240],
@@ -52,7 +52,7 @@ function instruments(){
 function Battito(){
   let {PI,imul,sin,max,ceil,min,abs}=Math,SAMPLERATE=44100,L,R,FBASE=1.5*PI/SAMPLERATE,R_S=1,rnd=()=>((R_S=imul(R_S,0x15a4e35))>>>0)/2**32,NOTE=new Float32Array(256);for(let n=256;n--;)NOTE[n]=2**((n-128)/12)/256
   let WS=2048,W=Array.from({length:4},()=>new Float32Array(WS)),[SIN,SQUARE,SAW,TRI]=W;for(let i=0,x;(x=i/WS)<1;i++){SIN[i]=sin(x*2*PI);SQUARE[i]=x<.5?-1:1;SAW[i]=x-.5;TRI[i]=1-4*abs(x-.5)}
-  return(Battito=(o=>()=>o)({createbuffer(song){
+  return(Battito=(o=>()=>o)({createbuffer(song){R_S=1;
     let SR=song.tracks[0].s.length,PR=32,rowlen=ceil(SAMPLERATE*((60/song.bpm)/4)),TR=SR*PR,S=TR*rowlen,B=A.createBuffer(2,S,SAMPLERATE),[LL,RR]=[0,1].map(i=>B.getChannelData(i));if(!L||L.length<S){L=new Float32Array(S);R=new Float32Array(S)}
     for(let {v1,w1,o1,s1,d1,v2,w2,o2,s2,d2,ea,es,er,e1,e2,ct,ca,cr,mw,ms,ma,m1,mc,ds,da,ps,pa,nv,vm,s,p} of song.tracks){let envlen=ea+es+er,ai=1/ea,ri=1/er,lfostep=2**(ms-8)/rowlen,panstep=2**(ps-8)/rowlen,MW=W[mw],W1=W[w1],W2=W[w2]
       L.fill(0,0,S);R.fill(0,0,S);ca*=FBASE;vm*=0.006;ma/=512;pa/=512;v1/=255;v2/=255;nv/=255;cr/=255;s1+=(o1-8)*12;d1=1+0.2*d1/255;s2+=(o2-8)*12;d2=1+0.2*d2/255
