@@ -141,7 +141,7 @@ Generating the song Ambidumbi, [Battito][ambidumbi] is 70 times faster than [Son
 
 The game-ready html **export** (engine + song) is **2k zipped**, thousands of times smaller than a wav file, and the entire **application** source-code (interface + engine) fits on a **3x5 card**. No external dependencies.  
 
-<a href="https://bacionejs.github.io/bacionejs/viewsource.html?file=https://raw.githubusercontent.com/bacionejs/battito/main/battito.html" target="_blank"><img width="200" src="https://github.com/user-attachments/assets/63bfc529-57ba-4772-a60a-dcdf2784941d" /></a>
+<a href="https://bacionejs.github.io/bacionejs/viewsource.html?file=https://raw.githubusercontent.com/bacionejs/battito/main/battito.html" target="_blank"><img width="200" src="https://github.com/user-attachments/assets/3c05b272-5a1c-4e89-ae25-4a4a2771a295" /></a>
 
 
 </details><details><summary>Why</summary>
