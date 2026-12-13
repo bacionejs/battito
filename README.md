@@ -150,7 +150,7 @@ I made this app because there was no **mobile friendly** solution for producing 
 
 </details>
 
-[^1]: The synth engine portion of this sequencer is a port of Jake Taylor's [public domain Sonant](https://github.com/user-attachments/assets/e01812b1-4b97-47e0-81a8-49d157aa89bf)
+[^1]: The synth engine portion of this sequencer is a port of Jake Taylor's [public domain Sonant](https://github.com/parasyte/sonant-rs/issues/16#issuecomment-2979650137)
 
 
 [beatnic]: https://bacionejs.github.io/battito/battito.html#eJyt0s1ugzAMB/B3+Z99iJ0vklepODDa08SGStUeqr77REyrhtGphykSScAY54ev+BgHZDaGcDp2/eeEvLvizMjiPeHCyIbwzciJMOlur9NZ7kGiQYIcCZPu9joduiX7YdL9EdmnOK8YmQkHKVN/QhZC3yH7Obw/zskdYbiU9wZ9feh00gqGXj81lRT7DtkyYZyQHWHskIUJX2etdj5mZMJ8QqYyWsKIvNuxWDJl/MuqbW+0MhQ1DGrIvI0oihgUsURJOcus2DSKKMYsjtEbr45GHU3laNk5hfRcOUZ15JgqSVbJoJLBVJLBVZKl5A1JdXCLyHrok9fPzdqPk1R+cbMHDSuffacH2b+n5xubttswLHzJ/8HHsnRiUD92sW7F9NSKQvbRitav0Xwq1/hYb9K6SOxdHdPSjm3zK99T1iBbuTQiSBX7yOjWNeide+zLn18qXJ2ibW/t7QclFfsr
