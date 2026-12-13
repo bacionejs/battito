@@ -95,7 +95,7 @@ Depending on the cutoff type `t`, you must set `a` or `r` or there will be no so
 `w` Waveform - The shape of the modulation signal: Sine, Square, Saw, Triangle. Sine/Triangle gives smooth modulation (vibrato). Square gives an abrupt on/off effect (trills). Saw gives a repeating ramp.  
 `s` Speed - Low values = slow, evolving changes. High values = fast, aggressive modulation.  
 `a` Amount - The overall intensity.  
-`1` Modulate the pitch of Oscillator 1. A slow sine wave creates vibrato. A fast square wave creates a trill.  
+`1` Modulate the pitch of Oscillator 1.  
 `c` Modulate the cutoff frequency. A slow sine wave creates a gentle sweep. A speed-synced sawtooth or square wave creates a rhythmic wobble or wah effect.  
 
 ---
