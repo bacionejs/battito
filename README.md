@@ -76,7 +76,7 @@ Blends white noise with the oscillators. Essential for percussion (snares, hats)
 `a` Attack - The time it takes for the note to fade in. 0 = instant, percussive. High values = slow, swelling sound (pads).  
 `s` Sustain - The time the note is held at full volume. 0 = the note immediately starts releasing. High values = the note is held for longer. A percussive "pluck" sound would have low `a`, `s`, and `r`.  
 `r` Release - The time it takes for the note to fade out after the sustain period. Low values = abrupt stop. High values = long, echoing tail.  
-`1`/`2` Routes the envelope to modulate the pitch of Oscillator 1 or 2. Essential for creating kick drums, toms, and laser/zap sound effects. The attack time (`ea`) controls the speed of the pitch drop.  
+`1`/`2` Routes the envelope to modulate the pitch of Oscillator 1 or 2. Essential for creating kick drums, toms, and laser/zap sound effects. `er` controls the speed of the pitch drop.  
 
 ---
 
@@ -84,7 +84,7 @@ Blends white noise with the oscillators. Essential for percussion (snares, hats)
 
 `t` Type - The type of filter: Off, High-Pass, Low-Pass, Band-Pass, Notch. Set to Low-Pass for most classic synth sounds. Use High-Pass for hi-hats or thinning out a sound.  
 `a` Amount - For Low-Pass, lowering `a` makes the sound darker and more muffled.  
-`r` Resonance - Emphasizes the frequencies around the cutoff point. Low values are subtle. High values give a sharp, ringing, "squelchy" sound.  
+`r` Resonance - Emphasizes the frequencies around the cutoff point.  
   
 Depending on the cutoff type `t`, you must set `a` or `r` or there will be no sound.
 
@@ -92,7 +92,7 @@ Depending on the cutoff type `t`, you must set `a` or `r` or there will be no so
 
 `m` Modulation
 
-`w` Waveform - The shape of the modulation signal: Sine, Square, Saw, Triangle. Sine/Triangle gives smooth modulation (vibrato). Square gives an abrupt on/off effect (trills). Saw gives a repeating ramp.  
+`w` Waveform - The shape of the modulation signal: Sine, Square, Saw, Triangle. Sine/Triangle gives smooth modulation. Square gives an abrupt on/off effect. Saw gives a repeating ramp.  
 `s` Speed - Low values = slow, evolving changes. High values = fast, aggressive modulation.  
 `a` Amount - The overall intensity.  
 `1` Modulate the pitch of Oscillator 1.  
