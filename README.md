@@ -1,13 +1,10 @@
+
+<img alt="screenshot" src="https://github.com/user-attachments/assets/a55ab037-f617-456a-926b-219ec37b4bb5" />
+
+
 </details><details><summary>Tutorial</summary>
   
 https://github.com/user-attachments/assets/1b9c1c93-c284-4958-aac5-e2e40bde4b4f
-
-
-
-
-
-
-
 
 </details><details><summary>Run</summary>
 
