@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/1b9c1c93-c284-4958-aac5-e2e40bde4b4f
 
 ---
 
-The synth[^1] is a **2-oscillator subtractive synthesizer**. This means it starts with harmonically rich sounds (from oscillators) and then carves away parts of the sound to shape the final timbre.
+The synth is a **2-oscillator subtractive synthesizer**. This means it starts with harmonically rich sounds (from oscillators) and then carves away parts of the sound to shape the final timbre.
 
 To configure an instrument, click on one of the sequencer columns and manipulate the sliders. And like any other value, including sequences and patterns, you can configure the instruments from the **textarea**.
 
@@ -113,8 +113,6 @@ Depending on the cutoff type `t`, you must set `a` or `r` or there will be no so
 
 ---
 
-
-
 </details><details><summary>Advantages</summary>
 
 <table>
@@ -133,6 +131,9 @@ Depending on the cutoff type `t`, you must set `a` or `r` or there will be no so
 Generating the song Ambidumbi, [Battito][ambidumbi] is 70 times faster than [Sonant-X][ambidumbisonantx] and slightly faster than the [pl_synth][ambidumbiplsynth] WASM solution
 
 
+</details><details><summary>Lineage</summary>
+  
+The synth engine portion of this sequencer is a port of Jake Taylor's [public domain](https://github.com/parasyte/sonant-rs/issues/16#issuecomment-2979650137) [Sonant](https://www.pouet.net/prod.php?which=53615)
 
 
 
@@ -149,7 +150,6 @@ I made this app because there was no **mobile friendly** solution for producing 
 
 </details>
 
-[^1]: The synth engine portion of this sequencer is a port of Jake Taylor's [public domain Sonant](https://github.com/parasyte/sonant-rs/issues/16#issuecomment-2979650137)
 
 
 [beatnic]: https://bacionejs.github.io/battito/battito.html#eJyt0s1ugzAMB/B3+Z99iJ0vklepODDa08SGStUeqr77REyrhtGphykSScAY54ev+BgHZDaGcDp2/eeEvLvizMjiPeHCyIbwzciJMOlur9NZ7kGiQYIcCZPu9joduiX7YdL9EdmnOK8YmQkHKVN/QhZC3yH7Obw/zskdYbiU9wZ9feh00gqGXj81lRT7DtkyYZyQHWHskIUJX2etdj5mZMJ8QqYyWsKIvNuxWDJl/MuqbW+0MhQ1DGrIvI0oihgUsURJOcus2DSKKMYsjtEbr45GHU3laNk5hfRcOUZ15JgqSVbJoJLBVJLBVZKl5A1JdXCLyHrok9fPzdqPk1R+cbMHDSuffacH2b+n5xubttswLHzJ/8HHsnRiUD92sW7F9NSKQvbRitav0Xwq1/hYb9K6SOxdHdPSjm3zK99T1iBbuTQiSBX7yOjWNeide+zLn18qXJ2ibW/t7QclFfsr
