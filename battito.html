@@ -26,7 +26,7 @@ function source(s){let n;return s&&(n=Object.assign(A.createBufferSource(),{buff
 function loop(){if(S&&next()){if(cS!=pS){pS=cS;piano.update();sequencer.scrollTop=sequencer.cells[cSc].offsetTop-sequencer.clientHeight/2}if(cP!=pP){draw("#1115",`hsl(${cP*90},100%,50%)`);sequencer.update();playhead(cP);pP=cP}requestAnimationFrame(loop)}}
 function playhead(c){piano.cells.forEach(v=>v.style.transform="");for(let i=PC;i--;){PA[c*PC+i]>=0&&(piano.cells[c*PC+i].style.transform="scale(2)")}}
 function next(){let s=(A.currentTime-S.startTime)/(PR*rowSec());if(s>=cSl.length)return start();cS=cSl[s|0];cP=(cI=s*PR|0)%PR;cSc=1+(cS+1)*(SC+1);return 1}
-function toggleall(){let c=0,r=0,x;SONG.tracks.forEach((t,i)=>t.s.forEach((v,j)=>v&&(i>c&&(c=i),j>r&&(r=j))));x=R.some((v,i)=>i<=r&!v)|C.some((v,i)=>i<=c&!v);R.fill(x?1:0,0,r+1);C.fill(x?1:0,0,c+1)}
+function toggleall(){let c=0,r=0,x;SONG.tracks.forEach((t,i)=>t.s.forEach((v,j)=>v&&(i>c&&(c=i),j>r&&(r=j))));x=R.some((v,i)=>i<=r&!v)|C.some((v,i)=>i<=c&!v);R.fill(0).fill(x,0,r+1);C.fill(0).fill(x,0,c+1)}
 function range(){let c=SONG.tracks.filter((_,t)=>C[t]),r=cSl=RK.filter(i=>R[i]&&c.some(t=>t.s[i]));return c[0]&&r.length&&{...SONG,tracks:c.map(t=>({...t,s:r.map(s=>t.s[s])}))}}
 function preview(n){try{let t=track();if(t){P?.stop();P=tone(t,n||t.p?.[0]?.find(Boolean)||147);P.start();draw("#111","blue",P,t.ea+t.es+t.er,0)}}catch{}}
 function draw(f,k,s=S,len=rowSamples(),off=cI*len){let d=s.buffer.getChannelData(0),{width:w,height:h}=X.canvas;X.fillStyle=f;X.fillRect(0,0,w,h);X.strokeStyle=k;X.beginPath();for(let x=w;x--;)X.lineTo(x,h/2*(1+d[off+x*len/w|0]));X.stroke()}
