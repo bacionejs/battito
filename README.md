@@ -5,7 +5,8 @@
 
 </details><details><summary>Tutorial</summary>
   
-https://github.com/user-attachments/assets/1b9c1c93-c284-4958-aac5-e2e40bde4b4f
+https://github.com/user-attachments/assets/ff8f344e-feaf-4847-a927-f1cbe8148906
+
 
 </details><details><summary>Run</summary>
 
