@@ -155,8 +155,12 @@ The game-ready html **export** (engine + song) is **2k zipped**, thousands of ti
 
 
 </details><details><summary>Why</summary>
-  
-I made this app because there was no **mobile friendly** solution for producing music for size-constrained games
+
+Q: There are so many free apps better than this. Why would anybody choose yours?  
+A: I made this app because there was no **mobile friendly** solution for producing music for size-constrained games.  
+
+Q: Okay, I understand why the output needs to be small, but why did you make the UI code so small?  
+A: For minimalism, for fun.  
 
 </details>
 
