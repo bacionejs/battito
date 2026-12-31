@@ -1,21 +1,25 @@
 
 <img alt="screenshot" src="https://github.com/user-attachments/assets/a55ab037-f617-456a-926b-219ec37b4bb5" />
 
+</details><details><summary>Run</summary>
+
+[Run](https://bacionejs.github.io/battito/battito.html)  
+  
 </details><details><summary>How</summary>
 
 This app is designed mainly for a tablet. If you want to try it on a phone, click fullscreen and use it in portrait mode.  
 
 🚨 Requires a modern chromium-based browser.  
 
-To get started, watch the Tutorial, then read the Guide, Optional, and Instruments sections.  
+To get started, watch the Tutorial, try the Samples, then read the Guide, Optional, and Instruments sections.  
+
 
 </details><details><summary>Tutorial</summary>
   
 https://github.com/user-attachments/assets/ff8f344e-feaf-4847-a927-f1cbe8148906
 
 
-</details><details><summary>Run</summary>
-
+</details><details><summary>Samples</summary>
 **After opening a sample, click the sequencer corner to play it**  
 
 [Beatnic by mBitsnBites (simplified)][beatnic]  
@@ -23,9 +27,6 @@ https://github.com/user-attachments/assets/ff8f344e-feaf-4847-a927-f1cbe8148906
 [Ambidumbi by Gargaj][ambidumbi]  
 
 [Posiedon by Jake Taylor (ferris/yup)][posiedon]  
-
-  
-[blank](https://bacionejs.github.io/battito/battito.html)  
 
 
 </details><details><summary>Guide</summary>
