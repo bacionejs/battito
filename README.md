@@ -21,6 +21,9 @@ A: I made this app because there was no **mobile friendly** solution for produci
 Q: Okay, I understand why the output needs to be small, but why did you make the UI code so small?  
 A: For minimalism, for fun.  
 
+Q: But if somebody doesn't need small output, why would they want to use this app?  
+A: For minimalism, for fun: it's the world's smallest!  
+
 
 </details><details><summary>Tutorial</summary>
   
