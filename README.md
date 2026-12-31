@@ -13,6 +13,14 @@ This app is designed mainly for a tablet. If you want to try it on a phone, clic
 
 To get started, watch the Tutorial, try the Samples, then read the Guide, Optional, and Instruments sections.  
 
+</details><details><summary>Why</summary>
+
+Q: There are so many free apps better than this. Why would anybody choose yours?  
+A: I made this app because there was no **mobile friendly** solution for producing music for size-constrained games.  
+
+Q: Okay, I understand why the output needs to be small, but why did you make the UI code so small?  
+A: For minimalism, for fun.  
+
 
 </details><details><summary>Tutorial</summary>
   
@@ -154,13 +162,6 @@ The game-ready html **export** (engine + song) is **2k zipped**, thousands of ti
 <a href="https://bacionejs.github.io/bacionejs/viewsource.html?file=https://raw.githubusercontent.com/bacionejs/battito/main/battito.html" target="_blank"><img width="200" src="https://github.com/user-attachments/assets/3c05b272-5a1c-4e89-ae25-4a4a2771a295" /></a>
 
 
-</details><details><summary>Why</summary>
-
-Q: There are so many free apps better than this. Why would anybody choose yours?  
-A: I made this app because there was no **mobile friendly** solution for producing music for size-constrained games.  
-
-Q: Okay, I understand why the output needs to be small, but why did you make the UI code so small?  
-A: For minimalism, for fun.  
 
 </details>
 
