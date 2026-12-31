@@ -1,7 +1,13 @@
 
 <img alt="screenshot" src="https://github.com/user-attachments/assets/a55ab037-f617-456a-926b-219ec37b4bb5" />
 
+</details><details><summary>How</summary>
 
+This app is designed mainly for a tablet. If you want to try it on a phone, click fullscreen and use it in portrait mode.  
+
+🚨 Requires a modern chromium-based browser.  
+
+To get started, watch the Tutorial, then read the Guide, Optional, and Instruments sections.  
 
 </details><details><summary>Tutorial</summary>
   
